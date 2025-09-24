@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Práctica 2</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: #222;
+        font-family: Arial, sans-serif;
+      }
+      canvas {
+        border: 2px solid #444;
+        background-color: #000;
+      }
+      .info {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        color: white;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="info">
+      <h3>Práctica 2</h3>
+      <p>Pong</p>
+      <div id="points"></div>
+      <div style="margin-top: 10px;">
+        <strong>Controles:</strong>
+        <ul>
+          <li>Jugador 1: W (arriba), S (abajo)</li>
+          <li>Jugador 2: Flecha arriba (arriba), Flecha abajo (abajo)</li>
+          <li>Barra espaciadora: Reanuda/Pausa el juego</li>
+        </ul>
+    </div>
+    <div id="paused" style="color: red; font-weight: bold;">El juego está pausado</div>
+    <div id="ended" style="color: green; font-weight: bold;"></div>
+    <canvas id="my_Canvas" width="400" height="400"></canvas>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
